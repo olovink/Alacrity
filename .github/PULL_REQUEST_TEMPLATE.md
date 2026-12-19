@@ -1,17 +1,17 @@
 ### Description
-<!-- What's this PR for? -->
+<!-- What does this PR change? -->
 
 
-### Reason to modify
-<!-- 
-- Think twice before modifying: is it the best way? will it break things? 
-- Have you made sure that there is actually a problem before trying to fix it?
-- Explain the logic behind your changes - WHY and HOW what you have done works
+### Why is this change needed?
+<!--
+- Is there an actual problem? Have you verified it?
+- Explain WHY the change is needed and HOW it works.
 -->
 
-### Tests & Reviews
-<!-- Uncomment based on the situation -->
 
-<!-- I have tested the code and it works. -->
 
-<!-- Please review things below: -->
+### Testing
+<!-- How did you test it? Paste commands or logs if useful. -->
+
+- [ ] I ran the server and verified the change
+- [ ] PHP syntax check passes (`php -l`)
